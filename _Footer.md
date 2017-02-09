@@ -1,1 +1,1 @@
-[![by-mistake](http://res.cloudinary.com/by-mistake-com/image/upload/c_scale,h_96/v1486674468/logo.by-mistake.v3-site_ptnxjs.png)](http://www.by-mistake.com)
+[![by-mistake](http://res.cloudinary.com/by-mistake-com/image/upload/c_scale,h_96/v1486674678/logo.by-mistake.v3-site_nobg_ksluog.png)](http://www.by-mistake.com)
